@@ -1,0 +1,27 @@
+/* PALETTE PROVENANCE. Every literal is sampled from brand art; none is invented.
+   LOGO = brand/LOGO ROBLOXREKT PNG...png (opaque pixels, dominant bucket per hue).
+   COVER = reference/SAMPUL ROBLOXREKT JPG.jpg.jpeg (the brand's own smirk-cube banner). */
+:root {
+  --c-void: #020202;    /* COVER ink */
+  --c-ink: #1c1b24;     /* LOGO jacket ink */
+  --c-hoodie: #25222c;  /* LOGO jacket fold */
+  --c-hair: #361a17;    /* LOGO hair shadow */
+  --c-rust: #9b4423;    /* LOGO hair light */
+  --c-tan: #f3945c;     /* LOGO skin shade */
+  --c-skin: #fcbc94;    /* LOGO skin */
+  --c-paper: #e5e4fb;   /* LOGO white stripe */
+  --c-white: #fdfefb;   /* COVER highlight */
+  --c-blue: #026cfd;    /* LOGO jacket blue */
+  --c-cobalt: #014ceb;  /* LOGO hood blue */
+  --c-navy: #1403bb;    /* COVER blue ring */
+  --c-violet: #64039b;  /* COVER violet ring */
+  --c-magenta: #fb13fa; /* COVER magenta */
+  --c-pink: #f4035b;    /* COVER pink ring */
+  --c-red: #f3041c;     /* COVER red ring */
+  --c-orange: #fba303;  /* COVER face shade */
+  --c-yellow: #fdfb03;  /* COVER face */
+  --c-lime: #a3fb0b;    /* COVER lime ring */
+  --c-green: #04fa0b;   /* COVER green ring */
+  --c-cyan: #04fafc;    /* COVER cyan ring */
+  --color-accent: var(--c-yellow);
+}
